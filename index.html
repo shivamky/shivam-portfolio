@@ -45,8 +45,8 @@
         </div>
         <aside class="hero-card" aria-label="What I do">
           <div class="hero-card-status"><i></i>Open to new projects</div>
-          <div class="hero-card-row"><strong>Develop</strong><span>HTML, CSS, JavaScript, React, Node.js</span></div>
-          <div class="hero-card-row"><strong>Design</strong><span>Branding, UI, posters and social media visuals</span></div>
+          <div class="hero-card-row"><strong>Develop</strong><span>HTML, CSS, JavaScript, WordPress</span></div>
+          <div class="hero-card-row"><strong>Design</strong><span>Logo Design, Branding, Business Card Design, UI Design</span></div>
         </aside>
       </div>
       <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
@@ -273,13 +273,19 @@
             <span>Chat on WhatsApp</span>
           </a>
         </div>
-        <form class="form reveal" id="contactForm" novalidate>
+        <form class="form reveal" id="contactForm" action="https://formspree.io/f/mrpqvpyj" method="POST" accept-charset="UTF-8" novalidate>
           <label for="name">Your name</label>
           <input id="name" name="name" type="text" autocomplete="name" required>
           <label for="email">Your email</label>
           <input id="email" name="email" type="email" autocomplete="email" required>
           <label for="message">Message</label>
           <textarea id="message" name="message" rows="5" required></textarea>
+          <input type="hidden" name="_subject" value="New message from your portfolio website">
+          <!-- Honeypot: hidden from people, bots fill it in and get ignored -->
+          <div class="form-hp" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
           <button type="submit" class="btn btn-primary">Send message</button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>

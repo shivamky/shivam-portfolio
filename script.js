@@ -50,29 +50,76 @@ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.querySelectorAll('.bar i').forEach((bar) => { bar.style.width = bar.dataset.level + '%'; });
 }
 
-// Contact form: validates, then opens the visitor's email app
+// Contact form: validates, then sends to Formspree with fetch()
 const form = document.getElementById('contactForm');
 const status = document.getElementById('formStatus');
-const MY_EMAIL = 'shivam22p@gmail.com'; // primary email: the contact form opens a message to this address
+const submitBtn = form.querySelector('button[type="submit"]');
+const submitLabel = submitBtn.textContent;
 
-form.addEventListener('submit', (e) => {
+const setStatus = (text, type) => {
+  status.textContent = text;
+  status.className = 'form-status' + (type ? ' ' + type : '');
+};
+
+form.addEventListener('submit', async (e) => {
   e.preventDefault();
-  const name = form.name.value.trim();
-  const email = form.email.value.trim();
-  const message = form.message.value.trim();
-  const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  const data = new FormData(form);
+  const name = String(data.get('name') || '').trim();
+  const email = String(data.get('email') || '').trim();
+  const message = String(data.get('message') || '').trim();
 
-  if (!name || !message || !valid) {
-    status.textContent = 'Please enter your name, a valid email and a message.';
-    status.className = 'form-status error';
+  // 1. Validate before sending anything
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  let problem = null;
+  if (!name) problem = { field: 'name', text: 'Please enter your name.' };
+  else if (!emailOk) problem = { field: 'email', text: 'Please enter a valid email address.' };
+  else if (message.length < 5) problem = { field: 'message', text: 'Please write a short message (at least 5 characters).' };
+  if (problem) {
+    setStatus(problem.text, 'error');
+    form.elements[problem.field].focus();
     return;
   }
-  const subject = encodeURIComponent('Portfolio message from ' + name);
-  const body = encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
-  window.location.href = `mailto:${MY_EMAIL}?subject=${subject}&body=${body}`;
-  status.textContent = 'Thanks, ' + name + '. Your email app should open with the message ready to send.';
-  status.className = 'form-status ok';
-  form.reset();
+
+  // 2. Honeypot: real visitors never see this field. If it is filled, a bot did it.
+  if (data.get('_gotcha')) {
+    setStatus('Message sent successfully!', 'ok');
+    form.reset();
+    return;
+  }
+
+  // 3. Send to Formspree
+  setStatus('Sending...', 'sending');
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+
+  try {
+    const res = await fetch(form.action, {
+      method: 'POST',
+      body: data,
+      headers: { Accept: 'application/json' },
+      signal: controller.signal
+    });
+    if (res.ok) {
+      setStatus('Message sent successfully!', 'ok');
+      form.reset();
+    } else {
+      let detail = '';
+      try {
+        const body = await res.json();
+        if (body && Array.isArray(body.errors)) detail = body.errors.map((x) => x.message).join(' ');
+      } catch (_) { /* no JSON error details */ }
+      setStatus((detail ? detail + ' ' : '') + 'Sorry, your message could not be sent. Your text is still here, so please try again, or reach me on WhatsApp or by email.', 'error');
+    }
+  } catch (err) {
+    const timedOut = err && err.name === 'AbortError';
+    setStatus((timedOut ? 'The request took too long. ' : 'Network problem. ') + 'Your message was not sent, but your text is still here. Please check your connection and try again, or reach me on WhatsApp or by email.', 'error');
+  } finally {
+    clearTimeout(timer);
+    submitBtn.disabled = false;
+    submitBtn.textContent = submitLabel;
+  }
 });
 
 

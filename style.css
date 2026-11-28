@@ -308,6 +308,9 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 .form-status { margin: .6rem 0 0; min-height: 1.5em; font-size: .95rem; }
 .form-status.ok { color: #4de8ae; }
 .form-status.error { color: #ff7b7b; }
+.form-status.sending { color: var(--blue-soft); }
+.form .btn[disabled] { opacity: .65; cursor: progress; transform: none; pointer-events: none; }
+.form-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
 /* ---------- Footer ---------- */
 .footer { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; padding: 2rem clamp(1.25rem, 4vw, 3rem); border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; background: linear-gradient(180deg, var(--bg), #02030a); }
