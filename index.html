@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shivam Yadav | Software Developer &amp; Graphic Designer</title>
+  <meta name="description" content="Portfolio of Shivam Yadav, a software developer and graphic designer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="progress" aria-hidden="true"></div>
+  <header class="site-header" id="header">
+    <a href="#home" class="logo" aria-label="Shivam Yadav, home"><span class="logo-mark">SY</span><span class="logo-text">Shivam Yadav</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Contact me</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="glow" id="glow" aria-hidden="true"></div>
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-hello">Hello, I'm</p>
+          <h1 class="hero-name"><span>Shivam</span> <span>Yadav</span></h1>
+          <p class="hero-title" aria-label="Software Developer and Graphic Designer"><span id="typed">Software Developer &amp; Graphic Designer</span><span class="cursor" aria-hidden="true"></span></p>
+          <p class="hero-role">I build fast, clean web apps and design bold visuals that people remember.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See my projects</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="What I do">
+          <div class="hero-card-status"><i></i>Open to new projects</div>
+          <div class="hero-card-row"><strong>Develop</strong><span>HTML, CSS, JavaScript, React, Node.js</span></div>
+          <div class="hero-card-row"><strong>Design</strong><span>Branding, UI, posters and social media visuals</span></div>
+        </aside>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+
+        <figure class="profile-card reveal">
+          <div class="profile-photo">
+            <span class="profile-initials" aria-hidden="true">SY</span>
+            <span class="profile-hint">Your photo goes here</span>
+            <!-- Put your photo at assets/profile.jpg (any 4:5 portrait works best). It replaces the placeholder automatically. -->
+            <img src="assets/profile.jpg" alt="Portrait of Shivam Yadav" loading="lazy" onerror="this.remove()">
+          </div>
+          <figcaption class="profile-caption">
+            <h3>Shivam Yadav</h3>
+            <p>Software Developer &amp; Graphic Designer</p>
+          </figcaption>
+        </figure>
+
+        <div class="about-content reveal">
+          <h2>About me</h2>
+          <p class="about-lead">I'm Shivam Yadav, a <strong>software developer</strong> and <strong>graphic designer</strong> who builds modern websites and designs visuals that look great and work well.</p>
+          <p>I enjoy building modern websites, creating attractive UI designs and solving real-world problems through technology. Working in both code and design lets me take an idea from the first layout to a finished, working product.</p>
+          <ul class="about-interests" aria-label="Interests">
+            <li>Modern websites</li>
+            <li>Attractive UI designs</li>
+            <li>Real-world problem solving</li>
+          </ul>
+          <div class="about-cards">
+            <article class="about-card">
+              <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+              <h3>Development</h3>
+              <p>Building modern, responsive websites with HTML, CSS and JavaScript.</p>
+            </article>
+            <article class="about-card">
+              <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18zM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span>
+              <h3>Graphic design</h3>
+              <p>Logo, brand identity and poster design, including work in Adobe Illustrator and Photoshop.</p>
+            </article>
+            <article class="about-card">
+              <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg></span>
+              <h3>Problem solving</h3>
+              <p>Using technology to solve real-world problems with simple, practical solutions.</p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="reveal">Skills</h2>
+        <p class="section-lead reveal">The tools and disciplines I work with across development and design.</p>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+              <div>
+                <h3>Web Development</h3>
+                <span class="skill-count">4 skills</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>WordPress</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2 0-1.5-1-1.7-1-3a2 2 0 0 1 2-2h2a4 4 0 0 0 4-4c0-4-4-7-9-7z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/></svg></span>
+              <div>
+                <h3>Graphic Design</h3>
+                <span class="skill-count">5 skills</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li>Adobe Photoshop</li>
+              <li>Adobe Illustrator</li>
+              <li>Logo Design</li>
+              <li>Branding</li>
+              <li>Business Card Design</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span>
+              <div>
+                <h3>UI &amp; Web Design</h3>
+                <span class="skill-count">3 skills</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li>Website Design</li>
+              <li>UI Design</li>
+              <li>Responsive Design</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="reveal">Projects</h2>
+        <p class="section-lead reveal">Selected work in brand identity, poster design and web development.</p>
+        <div class="projects">
+
+          <!-- 1. Junoon Dance Academy -->
+          <article class="project project-featured project-case reveal">
+            <div class="case-previews">
+              <figure class="case-card">
+                <a class="case-img" href="assets/projects/junoon-business-card.png" target="_blank" rel="noopener" aria-label="Open the business card design full size">
+                  <img src="assets/projects/junoon-business-card.png" alt="Junoon Dance Academy business card design" loading="lazy">
+                </a>
+                <figcaption>Business card</figcaption>
+              </figure>
+              <figure class="case-logo">
+                <a class="case-img" href="assets/projects/junoon-logo.png" target="_blank" rel="noopener" aria-label="Open the JDA logo full size">
+                  <img src="assets/projects/junoon-logo.png" alt="JDA logo for Junoon Dance Academy" loading="lazy">
+                </a>
+                <figcaption>JDA logo</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <div class="case-info">
+                <span class="case-category">Brand Identity &amp; Graphic Design</span>
+                <h3>Junoon Dance Academy</h3>
+                <p>Brand identity and graphic design for Junoon Dance Academy, covering a custom logo and a business card.</p>
+              </div>
+              <div class="case-meta">
+                <h4>Project details</h4>
+                <ul class="case-list">
+                  <li>Custom JDA logo designed in Adobe Illustrator</li>
+                  <li>Business card designed in Adobe Photoshop</li>
+                </ul>
+                <h4>Design tools</h4>
+                <ul class="tags"><li>Adobe Illustrator</li><li>Adobe Photoshop</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. 21 Days -->
+          <article class="project project-poster reveal">
+            <a class="poster-frame" href="assets/projects/21-days-poster.jpg" target="_blank" rel="noopener" aria-label="Open the 21 Days poster full size">
+              <img src="assets/projects/21-days-poster.jpg" alt="21 Days film promotional poster designed by Shivam Yadav" loading="lazy">
+            </a>
+            <div class="project-body">
+              <span class="case-category">Poster Design</span>
+              <h3>21 Days &ndash; Film Poster</h3>
+              <p>A film promotional poster designed by Shivam Yadav.</p>
+              <ul class="tags"><li>Poster Design</li><li>Film Promotion</li></ul>
+            </div>
+          </article>
+
+          <!-- 3. Afsos -->
+          <article class="project project-poster reveal">
+            <a class="poster-frame" href="assets/projects/afsos-poster.jpg" target="_blank" rel="noopener" aria-label="Open the Afsos poster full size">
+              <img src="assets/projects/afsos-poster.jpg" alt="Afsos cinematic movie poster designed by Shivam Yadav" loading="lazy">
+            </a>
+            <div class="project-body">
+              <span class="case-category">Poster Design</span>
+              <h3>Afsos &ndash; Movie Poster</h3>
+              <p>A cinematic movie poster designed by Shivam Yadav.</p>
+              <ul class="tags"><li>Poster Design</li><li>Movie Poster</li></ul>
+            </div>
+          </article>
+
+          <!-- 4. This portfolio -->
+          <article class="project project-wide reveal">
+            <a class="wide-frame" href="assets/projects/portfolio-preview.png" target="_blank" rel="noopener" aria-label="Open the portfolio preview full size">
+              <img src="assets/projects/portfolio-preview.png" alt="Preview of the Shivam Yadav portfolio website" loading="lazy">
+            </a>
+            <div class="project-body">
+              <span class="case-category">Web Development</span>
+              <h3>Shivam Yadav Portfolio</h3>
+              <p>A personal portfolio website built using HTML, CSS and JavaScript.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h2>Let's work together</h2>
+          <p>Have a project, an idea or a job opportunity? Send me a message and I'll reply as soon as I can.</p>
+          <ul class="contact-emails" aria-label="Email addresses">
+            <li class="is-primary">
+              <a class="email-card" href="mailto:shivam22p@gmail.com" aria-label="Primary email: shivam22p@gmail.com">
+                <span class="email-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+                <span class="email-text"><small>Primary email</small><strong>shivam22p@gmail.com</strong></span>
+              </a>
+            </li>
+            <li class="">
+              <a class="email-card" href="mailto:shivamky@outlook.in" aria-label="Secondary email: shivamky@outlook.in">
+                <span class="email-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+                <span class="email-text"><small>Secondary email</small><strong>shivamky@outlook.in</strong></span>
+              </a>
+            </li>
+          </ul>
+          <!-- HIDDEN until your profiles are ready: remove this comment wrapper (the opening and closing comment lines) and replace the two URLs with your real links.
+
+          <ul class="contact-links">
+            <li><a href="YOUR-GITHUB-URL" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="YOUR-LINKEDIN-URL" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+          -->
+          <a class="btn btn-whatsapp" href="https://wa.me/918354029227?text=Hello%20Shivam%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp (opens in a new tab)">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+        <form class="form reveal" id="contactForm" novalidate>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Shivam Yadav. All rights reserved.</p>
+    <a href="#home">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
